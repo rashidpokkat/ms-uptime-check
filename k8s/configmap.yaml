@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ms-uptime-config
+  namespace: ms-uptime
+  labels:
+    app.kubernetes.io/name: ms-uptime
+data:
+  BASE_URL: "https://api.live.karkinos.in"
+  LOGIN_PATH: "/auth/user/login"
+  LIVENESS_SUFFIX: "/actuator/health/liveness"
+  AUTH_PROFILE_NAME: "KDS"
+  REQUEST_TIMEOUT_SECONDS: "15"
+  ALERT_COOLDOWN_HOURS: "4"
+  STATE_FILE_PATH: "/data/alert-state.json"
+  # Comma-separated override. Comment out or leave empty to use the built-in list.
+  SERVICES: "appointment,audit,auth,batch,orders,case,cdr,clinical-event,communication,config-server,consent,data-sync,data-sync-cdr,data-sync-mdm,data-sync-patient,epro,event-config,in-app-notification,mdm-admin,meeting,messaging,mongo-trigger,notification,patient,payment,reporting,tag-management,task-management,tele-radiology,template,treatment-plan,unified-search,documents,url-shortner,webhook"

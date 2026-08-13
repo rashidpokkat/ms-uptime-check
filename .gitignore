@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+.idea/
+.vscode/
+dist/
+build/
+.DS_Store
+k8s/secret.yaml
+data/

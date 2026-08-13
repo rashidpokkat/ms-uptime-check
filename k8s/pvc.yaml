@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ms-uptime-state
+  namespace: ms-uptime
+  labels:
+    app.kubernetes.io/name: ms-uptime
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 100Mi
+  # Uncomment / set to match your cluster StorageClass if needed:
+  # storageClassName: standard
